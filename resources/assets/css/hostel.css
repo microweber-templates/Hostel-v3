@@ -1,0 +1,220 @@
+/* =============================================================================
+   Hostel template — identity CSS (standalone port).
+   Ported from the legacy Hostel v3 template:
+     assets/css/main.css
+     assets/templates_features/css/scss/styles-for-template.css
+     assets/css/custom.css
+   All rules scoped under body.Hostel so they never leak into admin/other templates.
+   ============================================================================= */
+
+body.Hostel {
+    font-family: var(--mw-font-family-sans-serif, Jost, sans-serif);
+    color: var(--mw-body-color, #000);
+    margin: 0;
+}
+
+body.Hostel b,
+body.Hostel strong {
+    font-weight: 600;
+}
+
+body.Hostel .main-content {
+    overflow: hidden;
+}
+
+body.Hostel section.section {
+    position: relative;
+}
+
+body.Hostel section.section:after {
+    content: '.';
+    font-size: 0;
+    display: block;
+    clear: both;
+}
+
+/* ---------- Header / navigation ---------- */
+body.Hostel .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: var(--mw-header-background-color, #fff);
+    border-bottom: 1px solid rgba(0, 0, 0, .06);
+    padding-block: var(--mw-header-padding-block, 10px);
+}
+
+body.Hostel .site-header .header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+body.Hostel .mw-big-header-logo {
+    width: auto;
+}
+
+body.Hostel .header-nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 20px;
+}
+
+body.Hostel .header-nav a {
+    color: var(--mw-header-link-color, #f4a261);
+    text-decoration: none;
+    transition: .3s;
+}
+
+body.Hostel .header-nav a:hover {
+    color: var(--mw-header-link-hover-color, #e76f51);
+}
+
+/* ---------- Hero / header section ---------- */
+body.Hostel .hero-section {
+    position: relative;
+    min-height: calc(100vh - 100px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    padding-block: 3rem;
+}
+
+body.Hostel .hero-section .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: #00000060;
+    z-index: 0;
+}
+
+body.Hostel .hero-section .hero-inner {
+    position: relative;
+    z-index: 1;
+}
+
+body.Hostel .header-section-title,
+body.Hostel .header-section-title span {
+    overflow-wrap: break-word;
+    font-size: var(--mw-heading-one, 64px);
+    color: #fff;
+}
+
+body.Hostel .header-section-p,
+body.Hostel .header-section-p span {
+    overflow-wrap: break-word;
+    color: #fff;
+}
+
+@media screen and (max-width: 991px) {
+    body.Hostel .header-section-title,
+    body.Hostel .header-section-title span {
+        font-size: 3rem;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    body.Hostel .header-section-title,
+    body.Hostel .header-section-title span {
+        font-size: 2.5rem;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    body.Hostel .header-section-title,
+    body.Hostel .header-section-title span {
+        font-size: 2rem;
+    }
+}
+
+/* ---------- Features ---------- */
+body.Hostel .features-skin-2 .features-skin-2-icons {
+    font-size: 48px;
+    color: var(--mw-primary-color, #f4a261);
+}
+
+/* ---------- Icon size helper (content anchor) ---------- */
+body.Hostel i.icon-size-64px {
+    font-size: 64px;
+    color: var(--mw-primary-color, #f4a261);
+}
+
+/* ---------- Section rhythm ---------- */
+body.Hostel .section {
+    padding-block: 4rem;
+}
+
+/* ---------- Footer ---------- */
+body.Hostel .site-footer {
+    background: var(--mw-footer-background-color, #1d1d1d);
+    color: var(--mw-footer-text-color, #fff);
+    padding-block: 3rem 1.5rem;
+}
+
+body.Hostel .site-footer h1,
+body.Hostel .site-footer h2,
+body.Hostel .site-footer h3,
+body.Hostel .site-footer h4,
+body.Hostel .site-footer h5,
+body.Hostel .site-footer h6,
+body.Hostel .site-footer p,
+body.Hostel .site-footer small {
+    color: var(--mw-footer-text-color, #fff);
+}
+
+body.Hostel .site-footer a {
+    color: var(--mw-footer-link-color, #f4a261);
+    text-decoration: none;
+}
+
+body.Hostel .site-footer a:hover {
+    color: var(--mw-footer-hover-link-color, #e76f51);
+}
+
+body.Hostel .footer-menu ul {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    padding-left: 0;
+    gap: 6px 16px;
+}
+
+/* ---------- To-top button ---------- */
+body.Hostel #to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    cursor: pointer;
+    opacity: .4;
+    z-index: 99;
+    border: none;
+    border-radius: 4px;
+    width: 44px;
+    height: 44px;
+    background: var(--mw-primary-color, #f4a261);
+    color: #fff;
+}
+
+body.Hostel #to-top:hover {
+    opacity: 1;
+}
+
+@media screen and (max-width: 700px) {
+    body.Hostel #to-top {
+        display: none !important;
+    }
+}
+
+/* ---------- Spacing helpers used by legacy markup ---------- */
+body.Hostel .mt-7,
+body.Hostel .my-7 {
+    margin-top: 3rem;
+}
+
+body.Hostel .mb-7,
+body.Hostel .my-7 {
+    margin-bottom: 3rem;
+}
