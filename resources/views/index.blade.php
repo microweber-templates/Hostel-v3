@@ -14,18 +14,11 @@ description: Home
 <!DOCTYPE html>
 <html prefix="og: http://ogp.me/ns#" <?php print lang_attributes(); ?>>
 <head>
-    <title>{content_meta_title}</title>
+    <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
 
-    <meta property="og:title" content="{content_meta_title}"/>
-    <meta name="keywords" content="{content_meta_keywords}"/>
-    <meta name="description" content="{content_meta_description}"/>
-    <meta property="og:type" content="{og_type}"/>
-    <meta property="og:url" content="{content_url}"/>
-    <meta property="og:image" content="{content_image}"/>
-    <meta property="og:description" content="{og_description}"/>
-    <meta property="og:site_name" content="{og_site_name}"/>
+    {!! meta_tags_head() !!}
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
